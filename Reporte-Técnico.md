@@ -53,14 +53,29 @@ Esto garantiza que el consenso se logre de manera **federada**, no dependiente d
 2. **Escalabilidad:** aunque SCP es eficiente, requiere coordinación en quorum slices, lo que podría complicar redes extremadamente grandes.  
 3. **Confianza federada:** la selección de nodos de confianza es subjetiva y requiere cuidado para evitar sesgos o concentración de poder.
 
+
+
 **Casos de uso recomendados:**
 - Pagos internacionales en tiempo real (ej. remesas).  
 - Transferencias de activos tokenizados.  
 - Redes financieras privadas donde se requiere rapidez y baja energía, sin depender de minería.
 
 ---
+**5. Simulador**
 
-## 5. Referencias APA
+<img width="1912" height="854" alt="image" src="https://github.com/user-attachments/assets/73ddb197-7de7-4af1-b4bd-8d22c36086eb" />
+
+--- 
+
+<img width="1919" height="845" alt="image" src="https://github.com/user-attachments/assets/c6919827-1f6e-46a2-86c8-f45ce1f9a1cc" />
+
+---
+<img width="1913" height="780" alt="image" src="https://github.com/user-attachments/assets/44397fc3-bd87-4fde-a908-c3f62f26d89e" />
+
+
+---
+
+** 6. Referencias APA**
 - Mazieres, D. (2015). *The Stellar Consensus Protocol: A Federated Model for Internet-level Consensus*. Stellar Development Foundation.  
 - Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System*.  
 - Buterin, V. (2020). *Ethereum 2.0 Specifications*. Ethereum Foundation.  
